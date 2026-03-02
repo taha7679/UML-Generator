@@ -153,7 +153,7 @@ CASE tool development
 
 Author
 
-MD Rehan Hussain
+MD TAHA HASAN
 B.Tech – Artificial Intelligence & Machine Learning
 Asansol Engineering College
 
